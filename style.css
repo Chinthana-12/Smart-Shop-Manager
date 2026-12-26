@@ -1,0 +1,411 @@
+
+/* ==========================================
+   SMART SHOP MANAGER
+   PROFESSIONAL COMPLETE CSS
+========================================== */
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5f8;
+    color: #243b55;
+    padding: 25px;
+    line-height: 1.5;
+}
+
+h1 {
+    background: #1e3557;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #1e3557;
+    font-size: 21px;
+    margin: 25px 0 16px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #dce3eb;
+}
+
+h3 {
+    color: #334b68;
+    font-size: 16px;
+    margin: 18px 0 12px;
+}
+
+p {
+    color: #334155;
+}
+
+/* SECTIONS */
+
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e0e6ed;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(30, 53, 87, 0.05);
+}
+
+/* LOGIN AND REGISTER */
+
+#loginSection,
+#registerSection {
+    max-width: 450px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#loginSection h2,
+#registerSection h2 {
+    margin-top: 0;
+    border-bottom: none;
+}
+
+#loginSection input,
+#registerSection input {
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* WELCOME AND LOGOUT */
+
+#welcomeUser {
+    display: inline-block;
+    margin-top: 0;
+    border: none;
+}
+
+#shopSection > button:first-of-type {
+    float: right;
+}
+
+/* INPUTS AND SELECTS */
+
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #243b55;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #315b89;
+    box-shadow: 0 0 0 3px rgba(49, 91, 137, 0.12);
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+input[readonly] {
+    background: #eef2f6;
+    color: #1e3557;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+
+label {
+    display: block;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-field {
+    min-width: 0;
+    width: 100%;
+}
+
+/* BUTTONS */
+
+button {
+    background: #1e3557;
+    color: #ffffff;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    white-space: nowrap;
+}
+
+button:hover {
+    background: #315b89;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* FORM ROWS */
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    align-items: end;
+    margin: 15px 0 22px;
+}
+
+/* ADD PRODUCT - SIX ITEMS IN ONE ROW */
+
+.form-row:has(#productName) {
+    grid-template-columns: 2fr 2fr 1fr 1fr 1.3fr 1.2fr;
+}
+
+.form-row:has(#productName) button {
+    width: 100%;
+}
+
+/* PAYMENT AND PURCHASE FORM */
+
+.form-row:has(#customerName) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.form-row:has(#totalAmount) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* CUSTOMER FORM */
+
+.form-row:has(#newCustomer) {
+    grid-template-columns: 2fr 2fr 1fr;
+}
+
+/* LATER PAYMENT FORM */
+
+.form-row:has(#pendingSale) {
+    grid-template-columns: 2fr 1.5fr 1.5fr 1.2fr;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin: 20px 0 25px;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    color: #243b55;
+    padding: 23px;
+    border: 1px solid #dce3eb;
+    border-top: 4px solid #243b55;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(20, 40, 65, 0.06);
+    text-align: left;
+    min-width: 0;
+}
+
+.dashboard-card h3 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.dashboard-card p {
+    color: #1e3557;
+    font-size: 27px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 25px;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+thead {
+    background: #1e3557;
+    color: #ffffff;
+}
+
+th {
+    padding: 13px 12px;
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tbody tr:hover {
+    background: #edf2f7;
+}
+
+/* TABLE ACTION BUTTONS */
+
+td button {
+    padding: 7px 10px;
+    font-size: 12px;
+    margin: 2px;
+}
+
+/* TABLE CONTAINER SCROLL SUPPORT */
+
+#shopSection {
+    overflow-x: auto;
+}
+
+#shopSection table {
+    min-width: 750px;
+}
+
+/* HORIZONTAL DIVIDERS */
+
+hr {
+    border: none;
+    border-top: 1px solid #dce3eb;
+    margin: 28px 0;
+}
+
+/* MESSAGE TEXT */
+
+#loginMessage,
+#registerMessage,
+#saleMessage,
+#laterPaymentMessage {
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1100px) {
+
+    body {
+        padding: 18px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-row:has(#productName) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .form-row:has(#customerName),
+    .form-row:has(#totalAmount) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-row:has(#pendingSale) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .dashboard-card {
+        padding: 15px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 12px;
+    }
+
+    .dashboard-card p {
+        font-size: 21px;
+    }
+
+    .form-row,
+    .form-row:has(#productName),
+    .form-row:has(#customerName),
+    .form-row:has(#totalAmount),
+    .form-row:has(#newCustomer),
+    .form-row:has(#pendingSale) {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    input,
+    select {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #shopSection > button:first-of-type {
+        float: none;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    #welcomeUser {
+        display: block;
+    }
+
+    td button {
+        width: auto;
+    }
+}
